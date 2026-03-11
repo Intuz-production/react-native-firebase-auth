@@ -1,4 +1,7 @@
-<h1>Introduction</h1>
+## About Intuz
+This library is maintained by [Intuz](https://www.intuz.com) — an AI-first software development company specializing in [React Native app development](https://www.intuz.com/custom-app-development)
+and [mobile app development](https://www.intuz.com/ios-development).
+<br><br>
 INTUZ represents login with Google and Facebook througth Firebase authentication using Redux framework in React Native. Let’s ready to implement it.
 
 <br>
